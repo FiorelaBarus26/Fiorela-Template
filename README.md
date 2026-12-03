@@ -234,12 +234,7 @@ Setelah mengedit naskah, gambar, atau kode, render ulang situs agar isi `docs/` 
 Jika menggunakan Git:
 
 ```bash
-quarto render --to pdf --no-clean
-quarto render --to epub --no-clean
-quarto render --to html
-git add .
-git commit -m "Update book content"
-git push origin main
+  
 ```
 
 GitHub Pages akan menerbitkan ulang situs dari folder `docs/` pada branch `main`.
